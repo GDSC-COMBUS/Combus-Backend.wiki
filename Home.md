@@ -14,7 +14,7 @@
   *  API 사용 시퀀스가 존재한다면 넘버링 형식으로 시퀀스를 정리하는 것이 좋습니다.
 
 ## ✅API 리스트업
-|API종류|API명|Method|URL|설명|완료여부|
+|API종류|API명|Method|URL|설명|완료|
 |:---|:---|:---:|:---:|:---|:-:|
 |장애인|[로그인](https://github.com/GDSC-COMBUS/Combus-Backend/wiki/%E2%99%BF-%EC%9E%A5%EC%95%A0%EC%9D%B8-%EB%A1%9C%EA%B7%B8%EC%9D%B8)| `POST` | /users/login |지급 받은 회원 번호로 로그인||
 ||[홈화면](https://github.com/GDSC-COMBUS/Combus-Backend/wiki/%E2%99%BF-%EC%9E%A5%EC%95%A0%EC%9D%B8-%ED%99%88%ED%99%94%EB%A9%B4)|||예약 내역 존재시 예약 내역 출력 / 없으면 예약하기 버튼||
