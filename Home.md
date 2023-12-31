@@ -1,4 +1,4 @@
-# 📜 COMBUS Backend API 
+# 🚌 COMBUS Backend API 
 
 ## ✅공통 요청/응답 형식
 1. 요청 데이터 형식: json 등
